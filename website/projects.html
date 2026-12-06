@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1010">
+    <meta name="description" content="Explore Vishesh Saini’s machine learning research, Python tools and full-stack projects.">
+    <title>Projects | Vishesh Saini</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/portfolio.css">
+    <script defer src="assets/js/project-filters.js"></script></head>
+  <body id="top"><a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <div class="site-header shell"><a class="brand" href="index.html" aria-label="Vishesh Saini, home"><span>VS</span><strong>Vishesh Saini<span class="period">.</span></strong></a>
+        <nav aria-label="Main navigation"><a href="index.html">Home</a><a aria-current="page" href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="shell">
+      <section class="inner">
+        <p class="eyebrow ruled">Portfolio</p>
+        <h1>Projects<span>.</span></h1>
+        <p class="lead">Experiments and applications in machine learning, local AI and full-stack development.</p>
+        <div class="filters" aria-label="Filter projects"><button type="button" aria-pressed="true" data-filter="All projects">All projects</button><button type="button" aria-pressed="false" data-filter="Full-stack">Full-stack</button><button type="button" aria-pressed="false" data-filter="Machine learning">Machine learning</button><button type="button" aria-pressed="false" data-filter="AI tooling">AI tooling</button></div>
+        <div class="project-grid">
+          <article id="tradex" data-category="Full-stack" class="project">
+            <div class="project-visual trade" aria-hidden="true">
+              <div class="trade-panel">
+                <div class="trade-label">Simulated capital <span>Illustration</span></div>
+                <div class="trade-value">₹10,00,000</div>
+                <div class="trade-plot">
+                  <div class="trade-area"></div>
+                  <div class="trade-line"></div>
+                </div>
+                <div class="trade-tabs"><span>Portfolio</span><span>Markets</span><span>Orders</span></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="eyebrow">Full-stack application</p>
+              <h3>TradeX</h3>
+              <p>A simulated stock-trading platform with ₹10 lakh in virtual capital. I built the React dashboard and the backend that validates trades, updates holdings, and calculates portfolio value and unrealized profit or loss.</p>
+              <details>
+                <summary>Implementation details</summary>
+                <p>The React dashboard includes watchlists and order history. FastAPI validates buy and sell orders, PostgreSQL stores holdings, and Alembic manages schema changes.</p>
+              </details>
+              <ul class="tags" aria-label="Technologies">
+                <li>React</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+                <li>SQLAlchemy</li>
+                <li>Google OAuth</li></ul><a class="discuss" href="contact.html?project=tradex">Discuss this project</a>
+          </div>
+          </article>
+          <article id="eeg" data-category="Machine learning" class="project">
+            <div class="project-visual eeg" aria-hidden="true">
+              <div class="eeg-bands">
+                <div></div>
+                <div></div>
+                <div></div>
+              </div>
+              <div class="eeg-callout"><strong>92.22%</strong><span>Valence test accuracy</span></div>
+            </div>
+            <div class="project-body">
+              <p class="eyebrow">Machine learning research</p>
+              <h3>EEG Emotion Recognition</h3>
+              <p>I used the DREAMER dataset to extract 317 features from 14 EEG channels and compared five classifiers. LightGBM reached 92.22% test accuracy on valence classification.</p>
+              <details>
+                <summary>Research method</summary>
+                <p>I divided recordings into one-second windows and extracted features across the theta, alpha, beta and gamma bands. I evaluated five classifiers using precision, recall, F1 and confusion matrices alongside accuracy.</p>
+              </details>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>Scikit-learn</li>
+                <li>LightGBM</li>
+                <li>XGBoost</li></ul><a class="discuss" href="contact.html?project=eeg">Discuss this project</a>
+          </div>
+          </article>
+          <article id="buildmate" data-category="AI tooling" class="project project-compact">
+            <div class="project-body">
+              <p class="eyebrow">Local AI tooling</p>
+              <h3>Buildmate</h3>
+              <p>A local coding assistant that searches and reviews existing codebases, runs tests, and proposes changes for approval. I built a semantic search pipeline using Python AST-based chunking, Nomic embeddings, and ChromaDB.</p>
+              <details>
+                <summary>Follow a change request</summary>
+                <p>Buildmate first retrieves relevant symbols from the project’s own index. Ollama runs inference locally, and the agent can inspect files or run tests before presenting a change for approval. Git integration, backups and rollback support the editing workflow.</p>
+              </details>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>React</li>
+                <li>Ollama</li>
+                <li>ChromaDB</li></ul><a class="discuss" href="contact.html?project=buildmate">Discuss this project</a>
+          </div>
+          </article>
+          <article id="telegram" data-category="AI tooling" class="project project-compact">
+            <div class="project-body">
+              <p class="eyebrow">Generative AI · In development</p>
+              <h3>Telegram AI Chatbot</h3>
+              <p>I’m building a Telegram bot that connects chat messages to the ChatGPT API. My current focus is refining how the bot handles prompts and improving the reliability of the integration.</p>
+              <details>
+                <summary>What I’m working on</summary>
+                <p>I’m tracing the path from a Telegram message to the model prompt and back to the conversation, debugging the API integration and refining how the application handles prompts.</p>
+              </details>
+              <ul class="tags" aria-label="Technologies">
+                <li>Python</li>
+                <li>ChatGPT API</li>
+                <li>Telegram Bot API</li></ul><a class="discuss" href="contact.html?project=telegram">Discuss this project</a>
+          </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="shell site-footer"><span>Vishesh Saini · Portfolio</span><a href="#top">Back to top</a></footer>
+  </body>
+</html>
