@@ -554,6 +554,8 @@ details p {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  /* The overflow container also needs to reserve horizontal swipes for the deck. */
+  touch-action: pan-y pinch-zoom;
   border: 1px solid #44574a;
   border-radius: 1rem;
   background: #141c17;
