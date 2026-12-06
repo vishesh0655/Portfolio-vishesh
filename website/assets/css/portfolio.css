@@ -730,7 +730,35 @@ details p {
   border-color: var(--mint);
 }
 
+.swipe-hint {
+  display: none;
+}
+
+@media (pointer: coarse) {
+  .swipe-hint {
+    display: block;
+    color: var(--paper);
+    margin-bottom: .2rem;
+  }
+  .site-header nav a, .filters button, .button {
+    min-height: 44px;
+    align-content: center;
+  }
+}
+
 @media(max-width:760px) {
+  body {
+    overflow-x: clip;
+  }
+  .intro, .about-grid, .contact-layout, .pipeline, .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .inquiry-form label {
+    min-width: 0;
+  }
+  .deck-copy, .channels a {
+    overflow-wrap: anywhere;
+  }
   .project-deck {
     margin: 1rem .45rem 0;
     max-width: 35rem;

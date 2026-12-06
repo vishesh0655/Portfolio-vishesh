@@ -77,7 +77,8 @@ if (deck) {
       gesture.dragging = true;
     }
     if (!motionPreference.matches) {
-      offset = Math.max(-80,Math.min(80,dx * .45));
+      const limit = stage.clientWidth * .32;
+      offset = Math.max(-limit, Math.min(limit, dx * .8));
       if (!frame) frame = requestAnimationFrame(paintDrag);
     }
   });
@@ -109,7 +110,10 @@ if (deck) {
   });
   stage.addEventListener("pointerup", finish);
   stage.addEventListener("pointercancel", finish);
-  stage.addEventListener("lostpointercapture", finish);
+  stage.addEventListener("lostpointercapture", event => {
+    // A touched child releases implicit capture when the stage takes over.
+    if (event.target === stage) finish(event);
+  });
   stage.addEventListener("dragstart", event => event.preventDefault());
   stage.addEventListener("click", event => {
     if (suppressClick && event.detail !== 0) event.preventDefault();
