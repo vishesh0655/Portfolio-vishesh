@@ -10,6 +10,9 @@ const types = {
   ".js": "text/javascript; charset=utf-8",
   ".woff2": "font/woff2",
   ".svg": "image/svg+xml",
+  ".pdf": "application/pdf",
+  ".png": "image/png",
+  ".webm": "video/webm",
   ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 };
 

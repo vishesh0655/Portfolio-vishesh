@@ -14,8 +14,10 @@
     <link rel="stylesheet" href="assets/css/portfolio.css">
     <link rel="stylesheet" href="assets/css/motion.css">
     <script>document.documentElement.classList.add('js')</script>
+    <script defer src="assets/js/project-deck.js"></script>
     <script defer src="assets/js/project-filters.js"></script>
     <script defer src="assets/js/motion.js"></script>
+    <script defer src="assets/js/neural-background.js"></script>
   </head>
   <body id="top" class="subpage"><div class="aurora" aria-hidden="true"></div><a class="skip-link" href="#main">Skip to content</a>
     <div class="scroll-progress" aria-hidden="true"><i></i></div>
@@ -33,17 +35,7 @@
         <div class="filters" aria-label="Filter projects" data-reveal="fade" style="--d:140ms"><button type="button" aria-pressed="true" data-filter="All projects">All projects</button><button type="button" aria-pressed="false" data-filter="Full-stack">Full-stack</button><button type="button" aria-pressed="false" data-filter="Machine learning">Machine learning</button><button type="button" aria-pressed="false" data-filter="AI tooling">AI tooling</button></div>
         <div class="project-grid" data-stagger="90">
           <article id="tradex" data-category="Full-stack" class="project" data-reveal>
-            <div class="project-visual trade" aria-hidden="true">
-              <div class="trade-panel">
-                <div class="trade-label">Simulated capital <span>Illustration</span></div>
-                <div class="trade-value">₹10,00,000</div>
-                <div class="trade-plot">
-                  <div class="trade-area"></div>
-                  <div class="trade-line"></div>
-                </div>
-                <div class="trade-tabs"><span>Portfolio</span><span>Markets</span><span>Orders</span></div>
-              </div>
-            </div>
+            <div class="project-visual exhibit exhibit--trade"><figure class="trade-figure"><video controls playsinline preload="none" poster="assets/projects/tradex-orders.png" aria-label="TradeX paper order and resulting position using demo data"><source src="assets/projects/tradex-demo.webm" type="video/webm"></video><figcaption>Demo account · 10 INFY filled at ₹1,500, then valued at ₹1,512.</figcaption></figure></div>
             <div class="project-body">
               <p class="eyebrow">Full-stack application</p>
               <h3>TradeX</h3>
@@ -57,51 +49,44 @@
                 <li>FastAPI</li>
                 <li>PostgreSQL</li>
                 <li>SQLAlchemy</li>
-                <li>Google OAuth</li></ul><a class="discuss" href="contact.html?project=tradex">Discuss this project</a>
+                <li>Google OAuth</li></ul><div class="project-links"><a class="stack-link" href="https://github.com/vishesh0655/TradeX">View repository ↗</a><a class="discuss" href="contact.html?project=tradex">Discuss this project</a></div>
           </div>
           </article>
           <article id="eeg" data-category="Machine learning" class="project" data-reveal>
-            <div class="project-visual eeg" aria-hidden="true">
-              <div class="eeg-bands">
-                <div></div>
-                <div></div>
-                <div></div>
-              </div>
-              <div class="eeg-callout"><strong>92.22%</strong><span>Valence test accuracy</span></div>
-            </div>
+            <div class="project-visual exhibit exhibit--eeg"><figure class="matrix-figure"><figcaption>LightGBM · Valence test windows</figcaption><table><caption>Confusion matrix by window count</caption><thead><tr><td></td><th scope="col">Pred. 0</th><th scope="col">Pred. 1</th></tr></thead><tbody><tr><th scope="row">Actual 0</th><td class="hit">5,745</td><td>962</td></tr><tr><th scope="row">Actual 1</th><td>479</td><td class="hit">9,963</td></tr></tbody></table></figure></div>
             <div class="project-body">
               <p class="eyebrow">Machine learning research</p>
               <h3>EEG Emotion Recognition</h3>
-              <p>I used the DREAMER dataset to extract 317 features from 14 EEG channels and compared five classifiers. LightGBM reached 92.22% test accuracy on valence classification.</p>
+              <p>I used the DREAMER dataset to extract 317 features from 14 EEG channels and compared five classifiers. The saved LightGBM confusion matrix shows the outcome for each valence class.</p>
               <details>
                 <summary>Research method</summary>
-                <p>I divided recordings into one-second windows and extracted features across the theta, alpha, beta and gamma bands. I evaluated five classifiers using precision, recall, F1 and confusion matrices alongside accuracy.</p>
+                <p>I split one-second windows 80/20 and stratified by valence class. Windows from a participant or trial could appear in both sets. Subject and trial normalization used the full feature table before the split. The saved matrix contains 15,708 correct predictions across 17,149 windows (91.60%). The portfolio-reported 92.22% has no matching run record in the saved figure. <a href="assets/projects/eeg-valence.png">Open original matrix</a>.</p>
               </details>
               <ul class="tags" aria-label="Technologies">
                 <li>Python</li>
                 <li>Scikit-learn</li>
                 <li>LightGBM</li>
-                <li>XGBoost</li></ul><a class="discuss" href="contact.html?project=eeg">Discuss this project</a>
+                <li>XGBoost</li></ul><div class="project-links"><a class="stack-link" href="https://github.com/vishesh0655/EEG-Based-Emotion-Recognition">View repository ↗</a><a class="discuss" href="contact.html?project=eeg">Discuss this project</a></div>
           </div>
           </article>
           <article id="buildmate" data-category="AI tooling" class="project" data-reveal>
-            <div class="project-visual build" aria-hidden="true">
-              <div class="code-stack"><span>repo /</span><span> ├─ symbols</span><span> └─ embeddings</span></div>
-            </div>
+            <div class="project-visual exhibit exhibit--build"><figure class="diff-figure"><figcaption>Buildmate · Debugging test</figcaption><p>“Find and fix this bug”</p><pre><code>app.py · value()
+<span class="removed">−    return 1</span>
+<span class="added">+    return 2</span></code></pre><small>Proposed change · Awaiting approval</small></figure></div>
             <div class="project-body">
               <p class="eyebrow">Local AI tooling</p>
               <h3>Buildmate</h3>
               <p>A local coding assistant that searches and reviews existing codebases, runs tests, and proposes changes for approval. I built a semantic search pipeline using Python AST-based chunking, Nomic embeddings, and ChromaDB.</p>
               <details>
                 <summary>Follow a change request</summary>
-                <p>Buildmate first retrieves relevant symbols from the project’s own index. Ollama runs inference locally, and the agent can inspect files or run tests before presenting a change for approval. Git integration, backups and rollback support the editing workflow.</p>
+                <p>The example above comes from a debugging integration test with a scripted model response. It reads app.py, generates a unified diff and waits for approval. In the application, Buildmate first retrieves relevant symbols from the project’s own index. Ollama runs inference locally, and the agent can inspect files or run tests before presenting a change for approval. Git integration, backups and rollback support the editing workflow.</p>
               </details>
               <ul class="tags" aria-label="Technologies">
                 <li>Python</li>
                 <li>FastAPI</li>
                 <li>React</li>
                 <li>Ollama</li>
-                <li>ChromaDB</li></ul><a class="discuss" href="contact.html?project=buildmate">Discuss this project</a>
+                <li>ChromaDB</li></ul><div class="project-links"><a class="stack-link" href="https://github.com/vishesh0655/ai-software-engineering-agent">View repository ↗</a><a class="discuss" href="contact.html?project=buildmate">Discuss this project</a></div>
           </div>
           </article>
           <article id="telegram" data-category="AI tooling" class="project" data-reveal>
@@ -119,11 +104,65 @@
               <ul class="tags" aria-label="Technologies">
                 <li>Python</li>
                 <li>ChatGPT API</li>
-                <li>Telegram Bot API</li></ul><a class="discuss" href="contact.html?project=telegram">Discuss this project</a>
+                <li>Telegram Bot API</li></ul><div class="project-links"><a class="stack-link" href="https://github.com/vishesh0655/telegram-chatbot">View repository ↗</a><a class="discuss" href="contact.html?project=telegram">Discuss this project</a></div>
           </div>
           </article>
         </div>
       </section>
+      <section class="deck-section" id="deck" aria-labelledby="deck-title">
+        <div class="section-head shell">
+          <p class="eyebrow ruled" data-reveal>The deck</p>
+          <h2 id="deck-title" data-reveal style="--y:38px">Four projects, <em>one shelf</em>.</h2>
+          <p class="section-lede" data-reveal style="--d:120ms">Drag the top card, swipe on a phone, or use the arrow keys. Pick a spine below to jump.</p>
+        </div>
+        <div class="shell">
+          <section class="project-deck" aria-label="Project deck" aria-roledescription="carousel" tabindex="0" data-reveal="fade">
+            <div class="deck-stage">
+              <article class="deck-card deck-tradex" data-title="TradeX" aria-label="1 of 4" aria-roledescription="slide">
+                <div class="deck-art" aria-hidden="true">
+                  <div class="candles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Full-stack application</p>
+                  <h3>TradeX</h3>
+                  <p>A virtual stock market with ₹10 lakh in simulated capital.</p><small>React · FastAPI · PostgreSQL</small><a href="projects.html#tradex">View project</a></div>
+              </article>
+              <article class="deck-card deck-eeg" data-title="EEG Emotion Recognition" aria-label="2 of 4" aria-roledescription="slide" hidden>
+                <div class="deck-art" aria-hidden="true">
+                  <div class="frequency"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Machine learning research</p>
+                  <h3>EEG Emotion Recognition</h3>
+                  <p>Classifying emotional valence from 14 channels of EEG data.</p><small>Python · LightGBM · scikit-learn</small><a href="projects.html#eeg">View project</a></div>
+              </article>
+              <article class="deck-card deck-buildmate" data-title="Buildmate" aria-label="3 of 4" aria-roledescription="slide" hidden>
+                <div class="deck-art" aria-hidden="true">
+                  <div class="code-stack"><span>repo /</span><span> ├─ symbols</span><span> └─ embeddings</span></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Local AI tooling</p>
+                  <h3>Buildmate</h3>
+                  <p>A local coding assistant that searches a repository and proposes changes for review.</p><small>Ollama · ChromaDB · FastAPI</small><a href="projects.html#buildmate">View project</a></div>
+              </article>
+              <article class="deck-card deck-telegram" data-title="Telegram AI Chatbot" aria-label="4 of 4" aria-roledescription="slide" hidden>
+                <div class="deck-art" aria-hidden="true">
+                  <div class="chat-art"><i></i><i></i><i></i></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Generative AI · In development</p>
+                  <h3>Telegram AI Chatbot</h3>
+                  <p>A Python bot connecting Telegram conversations to the ChatGPT API.</p><small>Python · Telegram Bot API</small><a href="projects.html#telegram">View project</a></div>
+              </article>
+            </div>
+            <div class="project-shelf" role="group" aria-label="Choose a project" hidden></div>
+            <div class="deck-controls" hidden><span><span class="swipe-hint">Swipe left or right</span><span aria-live="polite" aria-atomic="true">1 / 4 · TradeX</span></span>
+              <div><button type="button" data-step="-1" aria-label="Previous project">‹</button><button type="button" data-step="1" aria-label="Next project">›</button></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
     </main>
     <footer class="shell site-footer"><span>Vishesh Saini · Portfolio</span>
       <div class="foot-links"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></div><span class="foot-meta">Amity University · Punjab, IN</span>

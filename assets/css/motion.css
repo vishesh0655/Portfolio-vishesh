@@ -589,8 +589,8 @@ em, .serif {
   height: auto;
   aspect-ratio: 16 / 10;
   background-image:
-    linear-gradient(rgba(180, 158, 255, .07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(180, 158, 255, .07) 1px, transparent 1px);
+    linear-gradient(rgba(180, 158, 255, .038) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(180, 158, 255, .038) 1px, transparent 1px);
   background-size: 100% 25%, 10% 100%;
 }
 
@@ -2078,4 +2078,59 @@ html {
 
 @media (prefers-reduced-motion: reduce) {
   .aurora::before, .aurora::after { animation: none; }
+}
+
+.aurora canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+/* Project evidence stays legible inside both the sticky cards and the gallery. */
+.exhibit { padding: clamp(.85rem, 2.4vw, 1.7rem); }
+.exhibit--trade { background: radial-gradient(ellipse at 85% 90%, #164039, transparent 80%), #0b191d; }
+.exhibit--eeg { background: radial-gradient(ellipse at 22% 90%, #343157, transparent 80%), #151528; }
+.exhibit--build { background: radial-gradient(ellipse at 85% 90%, #20384b, transparent 80%), #101a27; }
+.exhibit figure { margin: 0; max-width: 100%; }
+.exhibit figcaption, .diff-figure small { font: .72rem/1.5 var(--font-mono); color: var(--muted); }
+.exhibit .trade-figure { width: 100%; }
+.trade-figure img, .trade-figure video { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .65rem; background: #0b111b; }
+.trade-figure figcaption { margin-top: .6rem; }
+.matrix-figure table { margin: .65rem auto 0; border-spacing: .22rem; font: .9rem/1.4 var(--font-mono); }
+.matrix-figure caption { color: var(--muted); font-size: .72rem; }
+.matrix-figure th { color: var(--muted); font-size: .7rem; font-weight: 500; }
+.matrix-figure td:not(:empty) { text-align: center; padding: .45rem .8rem; border-radius: .25rem; background: #29283e; }
+.matrix-figure td.hit { background: #554c78; color: #faf7ff; }
+.diff-figure { width: min(100%, 23rem); padding: 1rem; border: 1px solid var(--line); border-radius: .7rem; background: #0c1420; }
+.diff-figure p { margin: .6rem 0; font-size: .88rem; }
+.diff-figure pre { margin: .75rem 0; font: .83rem/1.7 var(--font-mono); }
+.diff-figure .removed { color: #e7a8ad; }
+.diff-figure .added { color: #9acebb; }
+.project-links, .work-end { display: flex; align-items: center; flex-wrap: wrap; gap: 1.1rem; }
+.project-links .discuss { margin: 0; }
+.work-end { justify-content: center; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
+.github-link { align-self: center; padding: .55rem .25rem; color: var(--muted); font-size: .87rem; }
+.github-link:hover { color: var(--accent); }
+.signal-foot b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.aurora::before { mask-image: linear-gradient(100deg, #0002, #0004 36%, #000 68%); }
+.aurora::after { opacity: .33; }
+
+@media (max-width: 720px) {
+  .site-header nav {
+    left: 0; right: 0; bottom: 0; transform: none;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    padding: 0 max(.5rem, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(.5rem, env(safe-area-inset-left));
+    border: 0; border-top: 1px solid var(--line); border-radius: 0;
+    background: rgba(12, 14, 30, .93); box-shadow: none;
+  }
+  .site-header nav a { justify-content: center; min-height: 46px; border-radius: 0; }
+  .site-header nav a[aria-current] { background: transparent; color: var(--ink); }
+  .site-header nav a[aria-current]::after {
+    display: block; position: absolute; top: 0; left: calc(50% - .7rem);
+    width: 1.4rem; height: 2px; border-radius: 0 0 2px 2px; background: var(--accent);
+  }
+  html { scroll-padding-bottom: calc(3.5rem + env(safe-area-inset-bottom)); }
+  .aurora::before { mask-image: linear-gradient(to bottom, #0003 10%, #0004 30%, #000 52%, #0008 76%); }
+  .hero-actions .github-link { flex-basis: 100%; text-align: left; padding-block: 0; }
 }

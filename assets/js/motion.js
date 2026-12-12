@@ -222,9 +222,9 @@
     let hzTimer = 0;
 
     const traces = [
-      { rgb: "180, 158, 255", alpha: 0.92, amp: 0.17, base: 0.31, freq: 3.1, speed: 0.00085, glow: 14 },
-      { rgb: "180, 158, 255", alpha: 0.4, amp: 0.1, base: 0.58, freq: 5.4, speed: -0.00062, glow: 0 },
-      { rgb: "144, 196, 255", alpha: 0.28, amp: 0.07, base: 0.79, freq: 8.6, speed: 0.00115, glow: 0 }
+      { rgb: "180, 158, 255", alpha: 0.92, amp: 0.17, base: 0.31, freq: 3.1, speed: 0.00085, glow: 4 },
+      { rgb: "180, 158, 255", alpha: 0.25, amp: 0.1, base: 0.58, freq: 5.4, speed: -0.00062, glow: 0 },
+      { rgb: "144, 196, 255", alpha: 0.16, amp: 0.07, base: 0.79, freq: 8.6, speed: 0.00115, glow: 0 }
     ];
 
     sizeSignal = () => {
