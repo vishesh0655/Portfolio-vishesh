@@ -33,20 +33,20 @@
 :root {
   color-scheme: dark;
 
-  --bg: #070a09;
-  --bg-2: #0a100e;
-  --panel: #0d1412;
-  --panel-2: #111a16;
-  --ink: #edf4ee;
-  --paper: #edf4ee;
-  --muted: #93a29a;
-  --accent: #a6f0bd;
-  --accent-dim: #7fbc93;
-  --page: #070a09;
+  --bg: #080a1b;
+  --bg-2: #0e1025;
+  --panel: #13152e;
+  --panel-2: #191c39;
+  --ink: #f2f1ff;
+  --paper: #f2f1ff;
+  --muted: #b0b2cd;
+  --accent: #c0acff;
+  --accent-dim: #a08cdd;
+  --page: #080a1b;
 
-  --line: rgba(226, 245, 233, .13);
-  --line-soft: rgba(226, 245, 233, .07);
-  --line-strong: rgba(226, 245, 233, .22);
+  --line: rgba(228, 226, 255, .13);
+  --line-soft: rgba(228, 226, 255, .07);
+  --line-strong: rgba(228, 226, 255, .22);
 
   --font-sans: "Inter", "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
@@ -194,7 +194,7 @@ body.is-scrolled header {
 }
 
 body.is-scrolled .site-header {
-  background: rgba(8, 13, 11, .72);
+  background: rgba(12, 13, 33, .72);
   border-color: var(--line);
   box-shadow: 0 18px 40px rgba(0, 0, 0, .38);
   backdrop-filter: blur(18px) saturate(1.1);
@@ -347,8 +347,8 @@ em, .serif {
 }
 
 .button-primary:hover {
-  background: #c4f8d5;
-  box-shadow: inset 0 1px 0 #fff, 0 0 0 4px rgba(166, 240, 189, .14), 0 14px 30px rgba(0, 0, 0, .35);
+  background: #d9cdff;
+  box-shadow: inset 0 1px 0 #fff, 0 0 0 4px rgba(180, 158, 255, .14), 0 14px 30px rgba(0, 0, 0, .35);
 }
 
 .button-secondary {
@@ -413,7 +413,7 @@ em, .serif {
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(70rem 40rem at 78% 22%, rgba(166, 240, 189, .07), transparent 62%),
+    radial-gradient(70rem 40rem at 78% 22%, rgba(180, 158, 255, .07), transparent 62%),
     radial-gradient(50rem 30rem at 8% 92%, rgba(120, 200, 255, .05), transparent 60%);
   pointer-events: none;
 }
@@ -527,7 +527,7 @@ em, .serif {
   border-radius: clamp(1.2rem, 2vw, 1.9rem);
   background:
     linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .01)),
-    #0a1210;
+    #101329;
   box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .9), inset 0 1px 0 rgba(255, 255, 255, .07);
   overflow: hidden;
   will-change: transform;
@@ -538,7 +538,7 @@ em, .serif {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(7, 10, 9, .55), transparent 28%, transparent 72%, rgba(7, 10, 9, .5));
+  background: linear-gradient(180deg, rgba(10, 12, 30, .55), transparent 28%, transparent 72%, rgba(10, 12, 30, .5));
 }
 
 .signal-chrome,
@@ -589,8 +589,8 @@ em, .serif {
   height: auto;
   aspect-ratio: 16 / 10;
   background-image:
-    linear-gradient(rgba(166, 240, 189, .07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(166, 240, 189, .07) 1px, transparent 1px);
+    linear-gradient(rgba(180, 158, 255, .07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(180, 158, 255, .07) 1px, transparent 1px);
   background-size: 100% 25%, 10% 100%;
 }
 
@@ -765,8 +765,8 @@ em, .serif {
   border: 1px solid var(--line-strong);
   border-radius: clamp(1.5rem, 3vw, 2.6rem);
   background:
-    radial-gradient(60rem 24rem at 88% -10%, rgba(166, 240, 189, .07), transparent 60%),
-    linear-gradient(180deg, #0f1714, #0a100e);
+    radial-gradient(60rem 24rem at 88% -10%, rgba(180, 158, 255, .07), transparent 60%),
+    linear-gradient(180deg, #19192e, #0e1025);
   box-shadow: 0 -18px 50px -30px rgba(0, 0, 0, .9), 0 40px 90px -50px rgba(0, 0, 0, 1);
   overflow: hidden;
   will-change: transform;
@@ -875,7 +875,7 @@ em, .serif {
   border: 1px solid var(--line-soft);
   border-radius: clamp(1rem, 2vw, 1.6rem);
   overflow: hidden;
-  background: radial-gradient(ellipse at 60% 110%, #143a2c, #0a1210 70%);
+  background: radial-gradient(ellipse at 60% 110%, #143a2c, #101329 70%);
 }
 
 .stack-art .eeg-bands {
@@ -955,7 +955,7 @@ em, .serif {
 }
 
 .stack-art .trade-area {
-  background: linear-gradient(#a6f0bd74, #a6f0bd00);
+  background: linear-gradient(#c0acff74, #c0acff00);
 }
 
 .stack-art .trade-line {
@@ -1102,7 +1102,7 @@ em, .serif {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: radial-gradient(50rem 26rem at 50% 120%, rgba(166, 240, 189, .1), transparent 65%);
+  background: radial-gradient(50rem 26rem at 50% 120%, rgba(180, 158, 255, .1), transparent 65%);
 }
 
 .cta-inner {
@@ -1284,7 +1284,7 @@ em, .serif {
   position: relative;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, #0e1613, #0a100e);
+  background: linear-gradient(180deg, #17192e, #0e1025);
   transition: translate .45s var(--ease-out), border-color .45s var(--ease-state),
     box-shadow .45s var(--ease-out);
 }
@@ -1429,7 +1429,7 @@ em, .serif {
   margin-top: 1.8rem;
   padding: 1rem 0 1rem 1.1rem;
   border-left: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
-  background: linear-gradient(90deg, rgba(166, 240, 189, .06), transparent 70%);
+  background: linear-gradient(90deg, rgba(180, 158, 255, .06), transparent 70%);
 }
 
 .achievement strong {
@@ -1482,7 +1482,7 @@ em, .serif {
   padding: clamp(1.3rem, 3vw, 2.1rem);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, #0e1613, #0a100e);
+  background: linear-gradient(180deg, #17192e, #0e1025);
 }
 
 .coursework h2 {
@@ -1545,7 +1545,7 @@ em, .serif {
 .coursework {
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: linear-gradient(180deg, #0e1613, #0a100e);
+  background: linear-gradient(180deg, #17192e, #0e1025);
 }
 
 .inquiry-form {
@@ -1590,7 +1590,7 @@ em, .serif {
 .inquiry-form :is(input, textarea, select):focus {
   border-color: color-mix(in srgb, var(--accent) 60%, transparent);
   background: rgba(255, 255, 255, .04);
-  box-shadow: 0 0 0 4px rgba(166, 240, 189, .1);
+  box-shadow: 0 0 0 4px rgba(180, 158, 255, .1);
   outline: none;
 }
 
@@ -1810,7 +1810,7 @@ em, .serif {
     margin-left: .9rem;
     margin-right: auto;
     padding: .35rem .9rem .35rem .4rem;
-    background: rgba(10, 16, 14, .92);
+    background: rgba(14, 16, 37, .92);
     border-color: var(--line);
     /* No backdrop-filter here: it would become the containing block for the
        fixed bottom nav and pull it back up into the header. */
@@ -1832,7 +1832,7 @@ em, .serif {
     padding: .35rem;
     border: 1px solid var(--line);
     border-radius: 999px;
-    background: rgba(10, 16, 14, .86);
+    background: rgba(14, 16, 37, .86);
     box-shadow: 0 20px 40px rgba(0, 0, 0, .5);
     backdrop-filter: blur(20px) saturate(1.1);
     -webkit-backdrop-filter: blur(20px) saturate(1.1);
@@ -1842,7 +1842,7 @@ em, .serif {
   /* The scrolled header must not gain a backdrop filter on phones: it would
      become the containing block for the fixed nav and drag it to the top. */
   body.is-scrolled .site-header {
-    background: rgba(10, 16, 14, .94);
+    background: rgba(14, 16, 37, .94);
     box-shadow: none;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
@@ -1855,7 +1855,7 @@ em, .serif {
   }
 
   .site-header nav a[aria-current] {
-    background: rgba(166, 240, 189, .14);
+    background: rgba(180, 158, 255, .14);
     border-color: transparent;
     color: var(--accent);
   }
@@ -2025,4 +2025,87 @@ em, .serif {
   .button::after {
     display: none;
   }
+}
+
+/* The sky sits beneath the document so links and project controls stay interactive. */
+body {
+  isolation: isolate;
+  background: transparent;
+}
+
+html {
+  background: #080a1b;
+}
+
+.cosmos {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 85% 10%, #52336470, transparent 46%),
+    radial-gradient(ellipse at 68% 40%, #37378470, transparent 58%),
+    radial-gradient(ellipse at 12% 90%, #12285890, transparent 48%), #080a1b;
+}
+
+.cosmos::before, .cosmos::after {
+  content: "";
+  position: absolute;
+  inset: -64px;
+  background: url("../sky.svg") repeat;
+  background-size: 640px 480px;
+  animation: star-drift 30s ease-in-out infinite alternate;
+}
+
+.cosmos::after {
+  opacity: .46;
+  background-size: 392px 294px;
+  background-position: 103px 97px;
+  animation-duration: 44s;
+  animation-direction: alternate-reverse;
+}
+
+.cosmos i {
+  position: absolute;
+  top: 4%;
+  right: 5%;
+  width: clamp(9rem, 16vw, 17rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: rotate(-24deg);
+  background:
+    radial-gradient(circle at 33% 81%, #13152c 20%, #282446d9 60%, transparent 85%),
+    repeating-linear-gradient(6deg, #b9a0e299 0 2%, #7a72ac80 4% 7%, #bfb4dd66 9% 11%),
+    #756d9f;
+  box-shadow: inset -2px 2px 5px #d8c7ffac, 4px -4px 34px #b495ff2b;
+}
+
+.cosmos i::before, .cosmos i::after {
+  content: "";
+  position: absolute;
+  inset: 36% -48%;
+  border: 6px double #d4beef99;
+  border-radius: 50%;
+  box-shadow: 0 2px 0 #a381c655, 0 5px 0 #9c8ec033;
+  clip-path: polygon(0 0, 25% 0, 25% 50%, 75% 50%, 75% 0, 100% 0, 100% 150%, 0 150%);
+}
+
+.cosmos i::after {
+  inset: 35% -55%;
+  border: 1px solid #b2a1db77;
+  box-shadow: none;
+}
+
+@keyframes star-drift {
+  from { transform: translate(-20px, 12px); }
+  to { transform: translate(28px, -22px); }
+}
+
+@media (max-width: 700px) {
+  .cosmos i { top: 11%; right: -2rem; opacity: .75; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmos::before, .cosmos::after { animation: none; }
 }

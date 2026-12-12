@@ -222,8 +222,8 @@
     let hzTimer = 0;
 
     const traces = [
-      { rgb: "166, 240, 189", alpha: 0.92, amp: 0.17, base: 0.31, freq: 3.1, speed: 0.00085, glow: 14 },
-      { rgb: "166, 240, 189", alpha: 0.4, amp: 0.1, base: 0.58, freq: 5.4, speed: -0.00062, glow: 0 },
+      { rgb: "180, 158, 255", alpha: 0.92, amp: 0.17, base: 0.31, freq: 3.1, speed: 0.00085, glow: 14 },
+      { rgb: "180, 158, 255", alpha: 0.4, amp: 0.1, base: 0.58, freq: 5.4, speed: -0.00062, glow: 0 },
       { rgb: "144, 196, 255", alpha: 0.28, amp: 0.07, base: 0.79, freq: 8.6, speed: 0.00115, glow: 0 }
     ];
 
@@ -283,9 +283,9 @@
       if (pointer.active) {
         const x = pointer.u * width;
         const line = ctx.createLinearGradient(0, 0, 0, height);
-        line.addColorStop(0, "rgba(166, 240, 189, 0)");
-        line.addColorStop(0.5, "rgba(166, 240, 189, .22)");
-        line.addColorStop(1, "rgba(166, 240, 189, 0)");
+        line.addColorStop(0, "rgba(180, 158, 255, 0)");
+        line.addColorStop(0.5, "rgba(180, 158, 255, .22)");
+        line.addColorStop(1, "rgba(180, 158, 255, 0)");
         ctx.strokeStyle = line;
         ctx.lineWidth = 1;
         ctx.beginPath();
@@ -295,7 +295,7 @@
 
         ctx.beginPath();
         ctx.arc(x, pointer.y * height, 2.6, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(166, 240, 189, .95)";
+        ctx.fillStyle = "rgba(180, 158, 255, .95)";
         ctx.fill();
       }
 
