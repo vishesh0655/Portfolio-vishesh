@@ -10,6 +10,20 @@ if (deck) {
   const cards = [...deck.querySelectorAll(".deck-card")];
   const controls = deck.querySelector(".deck-controls");
   const status = controls.querySelector("[aria-live]");
+  const shelf = deck.querySelector(".project-shelf");
+  const selectors = cards.map((card, position) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = card.classList[1];
+    button.textContent = card.dataset.title;
+    button.setAttribute("aria-pressed", String(position === 0));
+    button.addEventListener("click", () => {
+      if (position !== index) turn(position - index);
+    });
+    shelf.append(button);
+    return button;
+  });
+  shelf.hidden = false;
   let index = 0;
   let gesture = null;
   let suppressClick = false;
@@ -41,13 +55,15 @@ if (deck) {
     transition?.cancel();
     clearDrag();
     previous.hidden = true;
+    selectors[index].setAttribute("aria-pressed", "false");
     index = (index + step + cards.length) % cards.length;
+    selectors[index].setAttribute("aria-pressed", "true");
     const current = cards[index];
     current.hidden = false;
     status.textContent = (index + 1) + " / " + cards.length + " · " + current.dataset.title;
     if (!motionPreference.matches) {
       transition = current.animate([
-        {transform: "translateX(" + (step * 12) + "%) rotate(" + (step * 2) + "deg)", opacity: .6},
+        {transform: "translateX(" + (Math.sign(step) * 12) + "%) rotate(" + (Math.sign(step) * 2) + "deg)", opacity: .6},
         {transform: "none", opacity: 1}
       ], {duration: 245, easing: "ease-out"});
     }
@@ -59,6 +75,7 @@ if (deck) {
     if (!["ArrowLeft","ArrowRight"].includes(event.key) || event.altKey || event.ctrlKey || event.metaKey) return;
     event.preventDefault();
     turn(event.key === "ArrowLeft" ? -1 : 1);
+    if (shelf.contains(event.target)) selectors[index].focus();
   });
   stage.addEventListener("pointerdown", event => {
     if (!event.isPrimary || event.button !== 0) return;
