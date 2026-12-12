@@ -3,13 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0b1010">
-    <meta name="description" content="Explore Vishesh Saini’s machine learning research, Python tools and full-stack projects.">
-    <title>About | Vishesh Saini</title>
-    <link rel="icon" href="data:,">
+    <meta name="theme-color" content="#070a09">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="About Vishesh Saini: B.Tech Computer Science student specialising in AI and machine learning at Amity University, with project work in EEG research, full-stack apps and local AI tooling.">
+    <title>About — Vishesh Saini</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23a6f0bd'/%3E%3Ctext x='16' y='21.5' font-family='Inter,Arial,sans-serif' font-size='12.5' font-weight='700' fill='%23081009' text-anchor='middle'%3EVS%3C/text%3E%3C/svg%3E">
+    <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="stylesheet" href="assets/css/portfolio.css"></head>
-  <body id="top"><a class="skip-link" href="#main">Skip to content</a>
+    <link rel="stylesheet" href="assets/css/portfolio.css">
+    <link rel="stylesheet" href="assets/css/motion.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script defer src="assets/js/motion.js"></script>
+  </head>
+  <body id="top" class="subpage"><a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
     <header>
       <div class="site-header shell"><a class="brand" href="index.html" aria-label="Vishesh Saini, home"><span>VS</span><strong>Vishesh Saini<span class="period">.</span></strong></a>
         <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html">Projects</a><a aria-current="page" href="about.html">About</a><a href="contact.html">Contact</a></nav>
@@ -17,27 +25,32 @@
     </header>
     <main id="main" tabindex="-1" class="shell">
       <section class="inner">
-        <p class="eyebrow ruled">Background &amp; skills</p>
-        <h1>About me<span>.</span></h1>
+        <div class="page-mark" data-reveal="fade"><span>03 — About</span><span>B.Tech CSE · AI &amp; ML</span></div>
+        <p class="eyebrow ruled" data-reveal style="--y:18px">Background &amp; skills</p>
+        <h1 data-reveal style="--y:34px">About me<span>.</span></h1>
         <div class="about-grid">
           <div class="about-story">
-            <p class="about-intro">I’m pursuing a B.Tech in Computer Science and Engineering at Amity University, India, with a specialization in AI and machine learning. I expect to graduate in 2028.</p>
-            <p>Alongside my projects, I’m practicing data structures and algorithms in Python on LeetCode.</p>
-            <div class="achievement"><span class="eyebrow">Achievement</span><strong>3rd place, Smart India Hackathon internal round</strong><span>Amity University Punjab · 2025</span></div>
+            <p class="about-intro" data-reveal style="--d:90ms">I’m pursuing a B.Tech in Computer Science and Engineering at Amity University, India, with a specialization in AI and machine learning. I expect to graduate in 2028.</p>
+            <p data-reveal style="--d:150ms">Alongside my projects, I’m practicing data structures and algorithms in Python on LeetCode.</p>
+            <div class="achievement" data-reveal style="--d:210ms"><span class="eyebrow">Achievement</span><strong>3rd place, Smart India Hackathon internal round</strong><span>Amity University Punjab · 2025</span></div>
+            <div class="hero-actions" data-reveal style="--d:270ms"><a class="button button-primary" href="projects.html">Explore my projects</a><a class="button button-secondary" href="assets/documents/Vishesh-Saini-Resume.docx" download>Download résumé</a></div>
           </div>
-          <dl class="skills">
-            <div>
+          <dl class="skills" data-stagger="100" data-stagger-base="120">
+            <div data-reveal>
               <dt>Languages</dt>
               <dd>Python, C, C++, Java</dd></div>
-            <div>
+            <div data-reveal>
               <dt>Machine learning</dt>
               <dd>Feature engineering, model evaluation, scikit-learn</dd></div>
-            <div>
+            <div data-reveal>
               <dt>Software development</dt>
               <dd>React, FastAPI, PostgreSQL, REST APIs, Git</dd></div>
+            <div data-reveal>
+              <dt>Currently</dt>
+              <dd>Data structures &amp; algorithms, local LLM tooling</dd></div>
           </dl>
         </div>
-        <section class="coursework">
+        <section class="coursework" data-reveal style="--y:30px">
           <p class="eyebrow ruled">Coursework in practice</p>
           <h2>What I’m learning</h2>
           <details open name="learning">
@@ -53,9 +66,10 @@
             <p>In my EEG project I compared logistic regression, SVM, random forest, XGBoost and LightGBM on the same classification task. Precision, recall and confusion matrices helped me examine how the models classified samples.</p>
           </details>
         </section>
-        <div class="hero-actions"><a class="button button-primary" href="projects.html">Explore my projects</a><a class="button button-secondary" href="assets/documents/Vishesh-Saini-Resume.docx" download>Download résumé</a></div>
       </section>
     </main>
-    <footer class="shell site-footer"><span>Vishesh Saini · Portfolio</span><a href="#top">Back to top</a></footer>
+    <footer class="shell site-footer"><span>Vishesh Saini · Portfolio</span>
+      <div class="foot-links"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></div><span class="foot-meta">Amity University · Punjab, IN</span>
+    </footer>
   </body>
 </html>

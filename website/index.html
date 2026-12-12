@@ -3,148 +3,225 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0b1010">
-    <meta name="description" content="Explore Vishesh Saini’s machine learning research, Python tools and full-stack projects.">
-    <title>Home | Vishesh Saini</title>
-    <link rel="icon" href="data:,">
+    <meta name="theme-color" content="#070a09">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Vishesh Saini is a Python developer and AI/ML student who turns raw data — EEG signals, simulated trades, local codebases — into working software.">
+    <title>Vishesh Saini — Python developer &amp; AI/ML student</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23a6f0bd'/%3E%3Ctext x='16' y='21.5' font-family='Inter,Arial,sans-serif' font-size='12.5' font-weight='700' fill='%23081009' text-anchor='middle'%3EVS%3C/text%3E%3C/svg%3E">
+    <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="assets/css/portfolio.css">
-    <script defer src="assets/js/project-deck.js"></script></head>
+    <link rel="stylesheet" href="assets/css/motion.css">
+    <script>document.documentElement.classList.add('js')</script>
+    <script defer src="assets/js/project-deck.js"></script>
+    <script defer src="assets/js/motion.js"></script>
+  </head>
   <body id="top"><a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><i></i></div>
     <header>
       <div class="site-header shell"><a class="brand" href="index.html" aria-label="Vishesh Saini, home"><span>VS</span><strong>Vishesh Saini<span class="period">.</span></strong></a>
         <nav aria-label="Main navigation"><a aria-current="page" href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
       </div>
     </header>
-    <main id="main" tabindex="-1" class="shell">
-      <section class="intro">
-        <div>
-          <p class="eyebrow ruled">Developer portfolio</p>
-          <h1>Vishesh <em>Saini.</em></h1>
-          <h2>Python developer &amp; AI/ML student</h2>
-          <p class="lead">I build software that works with data, from decoding EEG signals to making local codebases searchable.</p>
-          <div class="hero-actions"><a class="button button-primary" href="projects.html">Explore projects</a><a class="button button-secondary" href="assets/documents/Vishesh-Saini-Resume.docx" download>Download résumé</a></div>
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-grid shell">
+          <div class="hero-copy">
+            <p class="badge appear appear--soft" style="--d:.05s"><span class="dot"></span>Vishesh Saini · Python &amp; AI/ML</p>
+            <h1 class="hero-title" id="hero-title">
+              <span class="hline"><span class="appear appear--mask" style="--d:.18s">Signals <em>in</em>,</span></span>
+              <span class="hline"><span class="appear appear--mask" style="--d:.32s">software <em>out</em>.</span></span>
+            </h1>
+            <p class="lede appear appear--soft" style="--d:.48s;--dur:1.2s">I read data — 14 EEG channels, ₹10 lakh of simulated trades, an entire codebase — and ship the software that makes it usable. <strong>Python, machine learning, full-stack.</strong></p>
+            <div class="hero-actions appear appear--btn" style="--d:.6s"><a class="button button-primary" href="projects.html">Explore projects</a><a class="button button-secondary" href="assets/documents/Vishesh-Saini-Resume.docx" download>Download résumé</a></div>
+          </div>
+          <div class="signal-shell">
+            <figure class="signal-frame appear appear--scale" style="--d:.34s">
+              <div class="signal-chrome"><span>CH 07 · <b>AF3</b></span><span class="signal-live"><i></i>Simulated trace</span></div>
+              <canvas class="signal-canvas" id="signal" aria-hidden="true"></canvas>
+              <div class="signal-foot"><span>Alpha <b data-hz>10.4</b> Hz</span><span>0 — 8 s</span></div>
+              <figcaption class="visually-hidden">An animated illustration of an EEG waveform reacting to the pointer.</figcaption>
+            </figure>
+          </div>
         </div>
-        <section class="project-deck" aria-label="Project deck" aria-roledescription="carousel" tabindex="0">
-          <div class="deck-stage">
-            <article class="deck-card deck-tradex" data-title="TradeX" aria-label="1 of 4" aria-roledescription="slide">
-              <div class="deck-art" aria-hidden="true">
-                <div class="candles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              </div>
-              <div class="deck-copy">
-                <p class="deck-category">Full-stack application</p>
-                <h3>TradeX</h3>
-                <p>A virtual stock market with ₹10 lakh in simulated capital.</p><small>React · FastAPI · PostgreSQL</small><a href="projects.html#tradex">View project</a></div>
-            </article>
-            <article class="deck-card deck-eeg" data-title="EEG Emotion Recognition" aria-label="2 of 4" aria-roledescription="slide" hidden>
-              <div class="deck-art" aria-hidden="true">
-                <div class="frequency"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              </div>
-              <div class="deck-copy">
-                <p class="deck-category">Machine learning research</p>
-                <h3>EEG Emotion Recognition</h3>
-                <p>Classifying emotional valence from 14 channels of EEG data.</p><small>Python · LightGBM · scikit-learn</small><a href="projects.html#eeg">View project</a></div>
-            </article>
-            <article class="deck-card deck-buildmate" data-title="Buildmate" aria-label="3 of 4" aria-roledescription="slide" hidden>
-              <div class="deck-art" aria-hidden="true">
-                <div class="code-stack"><span>repo /</span><span> ├─ symbols</span><span> └─ embeddings</span></div>
-              </div>
-              <div class="deck-copy">
-                <p class="deck-category">Local AI tooling</p>
-                <h3>Buildmate</h3>
-                <p>A local coding assistant that searches a repository and proposes changes for review.</p><small>Ollama · ChromaDB · FastAPI</small><a href="projects.html#buildmate">View project</a></div>
-            </article>
-            <article class="deck-card deck-telegram" data-title="Telegram AI Chatbot" aria-label="4 of 4" aria-roledescription="slide" hidden>
-              <div class="deck-art" aria-hidden="true">
-                <div class="chat-art"><i></i><i></i><i></i></div>
-              </div>
-              <div class="deck-copy">
-                <p class="deck-category">Generative AI · In development</p>
-                <h3>Telegram AI Chatbot</h3>
-                <p>A Python bot connecting Telegram conversations to the ChatGPT API.</p><small>Python · Telegram Bot API</small><a href="projects.html#telegram">View project</a></div>
-            </article>
-          </div>
-          <div class="project-shelf" role="group" aria-label="Choose a project" hidden></div>
-          <div class="deck-controls" hidden><span><span class="swipe-hint">Swipe left or right</span><span aria-live="polite" aria-atomic="true">1 / 4 · TradeX</span></span>
-            <div><button type="button" data-step="-1" aria-label="Previous project">‹</button><button type="button" data-step="1" aria-label="Next project">›</button></div>
-          </div>
-        </section>
+        <div class="hero-stats shell" data-stagger="90" data-stagger-base="760">
+          <div class="hero-stat appear appear--stat" style="--d:.8s"><b data-count="92.22" data-decimals="2" data-suffix="%">92.22%</b><span>Valence accuracy · EEG</span></div>
+          <div class="hero-stat appear appear--stat" style="--d:.9s"><b data-count="317">317</b><span>Features engineered</span></div>
+          <div class="hero-stat appear appear--stat" style="--d:1s"><b data-count="4">4</b><span>Projects shipped</span></div>
+          <div class="hero-stat appear appear--stat" style="--d:1.1s"><b>3rd</b><span>Smart India Hackathon</span></div>
+        </div>
       </section>
-      <section id="work" class="features">
-        <div class="row">
-          <div>
-            <p class="eyebrow ruled">Projects</p>
-            <h2>Selected work<span>.</span></h2>
-          </div><a href="projects.html">All projects (4)</a></div>
-        <div class="project-grid">
-          <article id="tradex" data-category="Full-stack" class="project">
-            <div class="project-visual trade" aria-hidden="true">
-              <div class="trade-panel">
-                <div class="trade-label">Simulated capital <span>Illustration</span></div>
-                <div class="trade-value">₹10,00,000</div>
-                <div class="trade-plot">
-                  <div class="trade-area"></div>
-                  <div class="trade-line"></div>
+
+      <section class="tools" aria-label="Tools and technologies">
+        <div class="tools-head shell">
+          <p class="eyebrow ruled" data-reveal>Stack in rotation</p>
+          <p data-reveal="fade">Scroll to drift the shelf</p>
+        </div>
+        <div class="marquee" data-marquee aria-hidden="true">
+          <div class="m-row" data-dir="1"><span>Python</span><span>scikit-learn</span><span>LightGBM</span><span>XGBoost</span><span>FastAPI</span><span>PostgreSQL</span><span>React</span><span>ChromaDB</span></div>
+          <div class="m-row" data-dir="-1"><span class="alt">NumPy</span><span class="alt">Pandas</span><span class="alt">SQLAlchemy</span><span class="alt">Ollama</span><span class="alt">Git</span><span class="alt">Telegram Bot API</span><span class="alt">Google OAuth</span><span class="alt">LeetCode</span></div>
+        </div>
+      </section>
+
+      <section id="work" aria-labelledby="work-title">
+        <div class="section-head shell">
+          <p class="eyebrow ruled" data-reveal>Selected work</p>
+          <h2 id="work-title" data-reveal style="--y:38px">Three builds, <em>one thread</em>.</h2>
+          <p class="section-lede" data-reveal style="--d:120ms">Every project starts as messy data and ends as something a person can operate: a dashboard, a classifier, an assistant. Scroll and the work stacks.</p>
+        </div>
+        <div class="stack" data-stack>
+          <div class="stack-slot">
+            <article class="stack-card" style="--i:0" aria-labelledby="card-tradex">
+              <div class="stack-inner">
+                <div class="stack-copy">
+                  <p class="stack-index" data-reveal>01 — Full-stack</p>
+                  <h3 id="card-tradex" data-reveal style="--d:80ms">Trade<em>X</em></h3>
+                  <p data-reveal style="--d:140ms">A virtual stock market with ₹10 lakh in simulated capital, and the backend that validates every order, revalues the portfolio and reports unrealised profit.</p>
+                  <p class="stack-meta" data-reveal style="--d:200ms">React · FastAPI · PostgreSQL</p>
+                  <a class="stack-link" data-reveal style="--d:260ms" href="projects.html#tradex">View project<svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
                 </div>
-                <div class="trade-tabs"><span>Portfolio</span><span>Markets</span><span>Orders</span></div>
+                <div class="stack-art stack-art--trade" aria-hidden="true" data-reveal="fade" style="--dur:.9s">
+                  <div class="trade-panel">
+                    <div class="trade-label">Simulated capital <span>Illustration</span></div>
+                    <div class="trade-value">₹10,00,000</div>
+                    <div class="trade-plot">
+                      <div class="trade-area"></div>
+                      <div class="trade-line"></div>
+                    </div>
+                    <div class="trade-tabs"><span>Portfolio</span><span>Markets</span><span>Orders</span></div>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div class="project-body">
-              <p class="eyebrow">Full-stack application</p>
-              <h3><a href="projects.html#tradex">TradeX</a></h3>
-              <p>A simulated stock-trading platform with ₹10 lakh in virtual capital. I built the React dashboard and the backend that validates trades, updates holdings, and calculates portfolio value and unrealized profit or loss.</p>
-              <ul class="tags" aria-label="Technologies">
-                <li>React</li>
-                <li>FastAPI</li>
-                <li>PostgreSQL</li>
-                <li>SQLAlchemy</li>
-                <li>Google OAuth</li></ul>
-            </div>
-          </article>
-          <article id="eeg" data-category="Machine learning" class="project">
-            <div class="project-visual eeg" aria-hidden="true">
-              <div class="eeg-bands">
-                <div></div>
-                <div></div>
-                <div></div>
+            </article>
+          </div>
+          <div class="stack-slot">
+            <article class="stack-card" style="--i:1" aria-labelledby="card-eeg">
+              <div class="stack-inner">
+                <div class="stack-copy">
+                  <p class="stack-index" data-reveal>02 — ML research</p>
+                  <h3 id="card-eeg" data-reveal style="--d:80ms">EEG emotion <em>recognition</em></h3>
+                  <p data-reveal style="--d:140ms">317 features from 14 channels of the DREAMER dataset, five classifiers compared, and LightGBM landing at 92.22% test accuracy on valence.</p>
+                  <p class="stack-meta" data-reveal style="--d:200ms">Python · scikit-learn · LightGBM</p>
+                  <a class="stack-link" data-reveal style="--d:260ms" href="projects.html#eeg">View project<svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+                <div class="stack-art stack-art--eeg" aria-hidden="true" data-reveal="fade" style="--dur:.9s">
+                  <div class="eeg-bands"><div></div><div></div><div></div></div>
+                  <div class="eeg-callout"><strong>92.22%</strong><span>Valence test accuracy</span></div>
+                </div>
               </div>
-              <div class="eeg-callout"><strong>92.22%</strong><span>Valence test accuracy</span></div>
-            </div>
-            <div class="project-body">
-              <p class="eyebrow">Machine learning research</p>
-              <h3><a href="projects.html#eeg">EEG Emotion Recognition</a></h3>
-              <p>I used the DREAMER dataset to extract 317 features from 14 EEG channels and compared five classifiers. LightGBM reached 92.22% test accuracy on valence classification.</p>
-              <ul class="tags" aria-label="Technologies">
-                <li>Python</li>
-                <li>Scikit-learn</li>
-                <li>LightGBM</li>
-                <li>XGBoost</li></ul>
-            </div>
-          </article>
+            </article>
+          </div>
+          <div class="stack-slot">
+            <article class="stack-card" style="--i:2" aria-labelledby="card-buildmate">
+              <div class="stack-inner">
+                <div class="stack-copy">
+                  <p class="stack-index" data-reveal>03 — AI tooling</p>
+                  <h3 id="card-buildmate" data-reveal style="--d:80ms">Build<em>mate</em></h3>
+                  <p data-reveal style="--d:140ms">A local coding assistant that splits a repository at syntax boundaries, embeds the symbols, retrieves what matters and proposes changes for review — all on your machine.</p>
+                  <p class="stack-meta" data-reveal style="--d:200ms">Ollama · ChromaDB · FastAPI</p>
+                  <a class="stack-link" data-reveal style="--d:260ms" href="projects.html#buildmate">View project<svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H5M11 3V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+                <div class="stack-art stack-art--build" aria-hidden="true" data-reveal="fade" style="--dur:.9s">
+                  <div class="code-stack"><span>repo /</span><span> ├─ symbols</span><span> └─ embeddings</span></div>
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
-      <section class="pipeline" aria-labelledby="pipeline-title">
-        <div>
-          <p class="eyebrow ruled">Inside the EEG project</p>
-          <h2 id="pipeline-title">From signal to prediction<span>.</span></h2>
-          <p class="lead">Explore the three stages of my DREAMER emotion recognition experiment.</p>
+
+      <section class="deck-section" id="deck" aria-labelledby="deck-title">
+        <div class="section-head shell">
+          <p class="eyebrow ruled" data-reveal>The deck</p>
+          <h2 id="deck-title" data-reveal style="--y:38px">Four projects, <em>one shelf</em>.</h2>
+          <p class="section-lede" data-reveal style="--d:120ms">Drag the top card, swipe on a phone, or use the arrow keys. Pick a spine below to jump.</p>
         </div>
-        <div class="stages">
-          <details name="stage" open>
-            <summary>Prepare the signal</summary>
-            <p>I split recordings from 14 EEG channels into one-second windows, then used subject and trial normalization to prepare the data.</p>
-          </details>
-          <details name="stage">
-            <summary>Extract features</summary>
+        <div class="shell">
+          <section class="project-deck" aria-label="Project deck" aria-roledescription="carousel" tabindex="0" data-reveal="fade">
+            <div class="deck-stage">
+              <article class="deck-card deck-tradex" data-title="TradeX" aria-label="1 of 4" aria-roledescription="slide">
+                <div class="deck-art" aria-hidden="true">
+                  <div class="candles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Full-stack application</p>
+                  <h3>TradeX</h3>
+                  <p>A virtual stock market with ₹10 lakh in simulated capital.</p><small>React · FastAPI · PostgreSQL</small><a href="projects.html#tradex">View project</a></div>
+              </article>
+              <article class="deck-card deck-eeg" data-title="EEG Emotion Recognition" aria-label="2 of 4" aria-roledescription="slide" hidden>
+                <div class="deck-art" aria-hidden="true">
+                  <div class="frequency"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Machine learning research</p>
+                  <h3>EEG Emotion Recognition</h3>
+                  <p>Classifying emotional valence from 14 channels of EEG data.</p><small>Python · LightGBM · scikit-learn</small><a href="projects.html#eeg">View project</a></div>
+              </article>
+              <article class="deck-card deck-buildmate" data-title="Buildmate" aria-label="3 of 4" aria-roledescription="slide" hidden>
+                <div class="deck-art" aria-hidden="true">
+                  <div class="code-stack"><span>repo /</span><span> ├─ symbols</span><span> └─ embeddings</span></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Local AI tooling</p>
+                  <h3>Buildmate</h3>
+                  <p>A local coding assistant that searches a repository and proposes changes for review.</p><small>Ollama · ChromaDB · FastAPI</small><a href="projects.html#buildmate">View project</a></div>
+              </article>
+              <article class="deck-card deck-telegram" data-title="Telegram AI Chatbot" aria-label="4 of 4" aria-roledescription="slide" hidden>
+                <div class="deck-art" aria-hidden="true">
+                  <div class="chat-art"><i></i><i></i><i></i></div>
+                </div>
+                <div class="deck-copy">
+                  <p class="deck-category">Generative AI · In development</p>
+                  <h3>Telegram AI Chatbot</h3>
+                  <p>A Python bot connecting Telegram conversations to the ChatGPT API.</p><small>Python · Telegram Bot API</small><a href="projects.html#telegram">View project</a></div>
+              </article>
+            </div>
+            <div class="project-shelf" role="group" aria-label="Choose a project" hidden></div>
+            <div class="deck-controls" hidden><span><span class="swipe-hint">Swipe left or right</span><span aria-live="polite" aria-atomic="true">1 / 4 · TradeX</span></span>
+              <div><button type="button" data-step="-1" aria-label="Previous project">‹</button><button type="button" data-step="1" aria-label="Next project">›</button></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="pipeline shell" aria-labelledby="pipeline-title">
+        <div class="pipeline-head">
+          <p class="eyebrow ruled" data-reveal>Inside the EEG project</p>
+          <h2 id="pipeline-title" data-reveal style="--y:34px">From signal to <em>prediction</em>.</h2>
+          <p class="lead" data-reveal style="--d:110ms">Three stages of the DREAMER experiment, from raw channels to a valence score.</p>
+        </div>
+        <ol class="steps" data-steps data-stagger="130" data-stagger-base="60">
+          <li class="step" data-reveal>
+            <p class="step-num">Step 01</p>
+            <h3>Prepare the signal</h3>
+            <p>I split recordings from 14 EEG channels into one-second windows, then used subject and trial normalisation to prepare the data.</p>
+          </li>
+          <li class="step" data-reveal>
+            <p class="step-num">Step 02</p>
+            <h3>Extract features</h3>
             <p>I engineered 317 features across the theta, alpha, beta and gamma bands, including band ratios and measurements of hemispheric asymmetry.</p>
-          </details>
-          <details name="stage">
-            <summary>Evaluate predictions</summary>
-            <p>I compared five classifiers. LightGBM reached 92.22% test accuracy for valence classification on this dataset.</p>
-          </details>
+          </li>
+          <li class="step" data-reveal>
+            <p class="step-num">Step 03</p>
+            <h3>Evaluate predictions</h3>
+            <p>I compared five classifiers. LightGBM reached 92.22% test accuracy for valence classification on this dataset, checked with precision, recall and confusion matrices.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-title">
+        <div class="cta-inner shell">
+          <p class="eyebrow" data-reveal>Next</p>
+          <h2 id="cta-title" data-reveal style="--y:34px">Have a dataset that needs <em>software</em>?</h2>
+          <p data-reveal style="--d:110ms">I’m open to internships, research collaborations and freelance builds. Tell me what you’re working on and I’ll tell you how I’d approach it.</p>
+          <div class="hero-actions" data-reveal style="--d:180ms"><a class="button button-primary" href="contact.html">Start a conversation</a><a class="button button-secondary" href="assets/documents/Vishesh-Saini-Resume.docx" download>Read the résumé</a></div>
+          <p class="cta-mail" data-reveal="fade" style="--d:240ms"><a href="mailto:vishesh0655@gmail.com">vishesh0655@gmail.com</a></p>
         </div>
       </section>
     </main>
-    <footer class="shell site-footer"><span>Vishesh Saini · Portfolio</span><a href="#top">Back to top</a></footer>
+    <footer class="shell site-footer"><span>Vishesh Saini · Portfolio</span>
+      <div class="foot-links"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></div><span class="foot-meta">Amity University · Punjab, IN</span>
+    </footer>
   </body>
 </html>
